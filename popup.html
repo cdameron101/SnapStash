@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapStash</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <!-- Extension Header -->
+    <header>
+        <h1>🛍️ SnapStash</h1>
+        <p>Save it now. Shop it later.</p>
+    </header>
+
+    <!-- Current Product Preview -->
+    <section class="preview-section">
+        <h2>Current Item</h2>
+        <div class="preview-card">
+            <span class="preview-label">Product Name</span>
+            <p id="item-preview">Loading current item...</p>
+        </div>
+    </section>
+
+    <!-- Shopping Category Selection -->
+    <section class="save-section">
+        <label for="category">Select Category</label>
+
+        <select id="category">
+            <option value="Books">Books</option>
+            <option value="Clothes">Clothes</option>
+            <option value="Shoes">Shoes</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Pets">Pets</option>
+            <option value="Health">Health</option>
+        </select>
+
+        <button id="save-item">Save Item</button>
+
+        <p id="status-message"></p>
+    </section>
+
+    <!-- Saved Shopping Items -->
+    <section class="saved-section">
+        <div class="list-header">
+            <h2>Saved Items</h2>
+            <span id="item-count">0 items</span>
+        </div>
+
+        <ul id="shopping-list"></ul>
+
+        <p id="empty-message">No saved items yet.</p>
+    </section>
+
+    <!-- Extension Footer -->
+    <footer>
+        <p>SnapStash &copy; 2026</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="popup.js"></script>
+
+</body>
+</html>

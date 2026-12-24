@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "SnapStash",
+  "version": "1.0.0",
+  "description": "Save and organize your favorite shopping items in one place.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SnapStash"
+  }
+}
